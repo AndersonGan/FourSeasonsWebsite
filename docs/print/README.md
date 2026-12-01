@@ -15,7 +15,7 @@ current menu online.
 **Labels:** 1" × 2-5/8" address labels, 30 per 8.5" × 11" sheet (Avery 5160 /
 8160 layout).
 
-**QR code opens (and the sticker prints):** `https://fourseasonsgp.vercel.app/menu`
+**QR code opens (and the sticker prints):** `https://fourseasonsgp.vercel.app`
 (verified by decoding the printed PDF at 300 dpi and at 150 dpi).
 
 ### How to print
@@ -33,7 +33,7 @@ current menu online.
 
 ### ⚠ Before you print in bulk
 
-The code points at `fourseasonsgp.vercel.app/menu`. That address shows the
+The code points at `fourseasonsgp.vercel.app` (homepage). That address shows the
 **new** site only once the new website is launched (merged into the `main`
 branch on GitHub / promoted to production on Vercel). Until then it shows the
 old page. Launch first, test one sticker, then print the rest.
@@ -41,7 +41,7 @@ old page. Launch first, test one sticker, then print the rest.
 To point the stickers somewhere else (e.g. a custom domain you've bought):
 
 ```bash
-npm run qr:stickers -- https://www.example.com/menu
+npm run qr:stickers -- https://www.example.com
 ```
 
 Printed stickers can't be changed later, so keep `fourseasonsgp.vercel.app`

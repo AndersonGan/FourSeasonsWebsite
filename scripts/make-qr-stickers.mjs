@@ -19,7 +19,7 @@ import path from "node:path";
 import QRCode from "qrcode";
 import { chromium } from "playwright";
 
-const URL_TARGET = process.argv[2] ?? "https://fourseasonsgp.vercel.app/menu";
+const URL_TARGET = process.argv[2] ?? "https://fourseasonsgp.vercel.app";
 const OUT = path.resolve("docs/print");
 fs.mkdirSync(OUT, { recursive: true });
 

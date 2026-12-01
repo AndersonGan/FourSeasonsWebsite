@@ -15,7 +15,7 @@ current menu online.
 **Labels:** 1" × 2-5/8" address labels, 30 per 8.5" × 11" sheet (Avery 5160 /
 8160 layout).
 
-**QR code opens:** `https://fourseasonsgp.vercel.app/menu`
+**QR code opens (and the sticker prints):** `https://fourseasonsgp.vercel.app/menu`
 (verified by decoding the printed PDF at 300 dpi and at 150 dpi).
 
 ### How to print

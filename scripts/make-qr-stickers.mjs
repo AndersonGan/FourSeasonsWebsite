@@ -42,6 +42,7 @@ const sticker = `
   <div class="text">
     <div class="eyebrow">Prices have changed</div>
     <div class="title">Scan for today’s<br/>menu &amp; prices</div>
+    <div class="url">${displayUrl}</div>
     <div class="foot">${emblem}<span>Four Seasons · (541) 479-6532</span></div>
   </div>
 </div>`;
@@ -58,8 +59,9 @@ html, body { width: 8.5in; background: #fff; -webkit-print-color-adjust: exact; 
 .qr svg { width: 100%; height: 100%; display: block; shape-rendering: crispEdges; }
 .text { flex: 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; border-left: 1.5pt solid #B82025; padding-left: 0.07in; height: 0.8in; }
 .eyebrow { font: 800 5.6pt/1 Manrope, sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: #B82025; }
-.title { font: 600 11.2pt/1.02 Fraunces, Georgia, serif; color: #24211D; margin-top: 3pt; letter-spacing: -0.01em; }
-.foot { display: flex; align-items: center; gap: 2.5pt; margin-top: 4pt; font: 600 5.3pt/1 Manrope, sans-serif; color: #246B54; white-space: nowrap; }
+.title { font: 600 10.8pt/1.0 Fraunces, Georgia, serif; color: #24211D; margin-top: 2.5pt; letter-spacing: -0.01em; }
+.url { font: 800 5.9pt/1 Manrope, sans-serif; color: #24211D; margin-top: 3pt; white-space: nowrap; letter-spacing: 0.01em; }
+.foot { display: flex; align-items: center; gap: 2.5pt; margin-top: 3pt; font: 600 5.3pt/1 Manrope, sans-serif; color: #246B54; white-space: nowrap; }
 .emblem { width: 9pt; height: 9pt; flex: none; }
 .sheet.guides .sticker { outline: 0.5pt dashed #bbb; outline-offset: -0.25pt; }
 `;
@@ -73,6 +75,13 @@ const p = await browser.newPage();
 // Production sheet (no guide lines).
 await p.setContent(page(false), { waitUntil: "networkidle" });
 await p.evaluate(() => document.fonts.ready);
+const clipped = await p.evaluate(() =>
+  [...document.querySelectorAll(".sticker .text > *")].some((el) => {
+    const t = el.closest(".text").getBoundingClientRect(), r = el.getBoundingClientRect();
+    return r.right > t.right + 0.5 || r.bottom > t.bottom + 0.5 || el.scrollWidth > el.clientWidth + 1;
+  }),
+);
+if (clipped) throw new Error("Sticker text does not fit — shorten the URL or reduce font sizes.");
 await p.pdf({ path: path.join(OUT, "qr-menu-stickers-letter-30up.pdf"), width: "8.5in", height: "11in", printBackground: true, preferCSSPageSize: true });
 
 // Test sheet with dashed outlines: print on plain paper, hold it behind a label sheet up to the light.

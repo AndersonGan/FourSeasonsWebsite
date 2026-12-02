@@ -1,0 +1,2301 @@
+{
+  "$comment": "Four Seasons to-go menu. Prices are integer cents (1075 = $10.75). Edit with care; run `npm run validate:menu` after every change. See docs/MENU_MANAGEMENT.md.",
+  "meta": {
+    "title": "To-Go Menu",
+    "pricesAsOf": "November 2026",
+    "source": "Transcribed from the restaurant's current printed to-go menu (two pages), supplied by the owner on November 27, 2026.",
+    "originalDocument": "/menu/four-seasons-to-go-menu.pdf",
+    "approval": "approved",
+    "currency": "USD",
+    "notes": [
+      "Heat indicator (chili): your choice of mild, medium or spicy.",
+      "Entrées come with steamed rice unless noted; pork fried rice instead is +$2.00.",
+      "No MSG."
+    ],
+    "spice": {
+      "levels": [
+        "Mild",
+        "Medium",
+        "Spicy"
+      ],
+      "extraSpicyCents": 0
+    }
+  },
+  "categories": [
+    {
+      "id": "appetizers",
+      "title": "Appetizers",
+      "sortOrder": 1,
+      "items": [
+        {
+          "id": "crab-puffs",
+          "name": "Crab Puffs (8 pc)",
+          "priceCents": 1075,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "bbq-pork",
+          "name": "BBQ Pork",
+          "priceCents": 1275,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "spring-rolls",
+          "name": "Spring Rolls (3 pc)",
+          "priceCents": 975,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "fried-wonton",
+          "name": "Fried Wonton",
+          "priceCents": 975,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "fried-shrimp",
+          "name": "Fried Shrimp",
+          "variants": [
+            {
+              "label": "10 pieces",
+              "priceCents": 1200
+            },
+            {
+              "label": "15 pieces",
+              "priceCents": 1425
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "potstickers",
+          "name": "Potstickers (8 pc)",
+          "priceCents": 1175,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "combo-appetizer",
+          "name": "Combo Appetizer",
+          "description": "Fried shrimp, BBQ pork, spring roll & crab puff",
+          "priceCents": 1425,
+          "components": [
+            "Fried Shrimp",
+            "BBQ Pork",
+            "Spring Roll",
+            "Crab Puff"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "dim-sum",
+      "title": "Dim Sum",
+      "sortOrder": 2,
+      "items": [
+        {
+          "id": "bbq-pork-buns",
+          "name": "BBQ Pork Buns (4 pc)",
+          "priceCents": 1025,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "sesame-balls",
+          "name": "Sesame Balls (8 pc)",
+          "priceCents": 975,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-dumplings",
+          "name": "Shrimp Dumplings (8 pc)",
+          "priceCents": 1125,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "mini-pork-soup-dumplings",
+          "name": "Mini Pork Soup Dumplings (6 pc)",
+          "priceCents": 1000,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "soup",
+      "title": "Soup",
+      "sortOrder": 3,
+      "items": [
+        {
+          "id": "egg-flower-soup",
+          "name": "Egg Flower Soup",
+          "variants": [
+            {
+              "label": "Cup",
+              "priceCents": 400
+            },
+            {
+              "label": "Small",
+              "priceCents": 500
+            },
+            {
+              "label": "Large",
+              "priceCents": 750
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "wonton-soup",
+          "name": "Wonton Soup",
+          "description": "Shrimp, BBQ pork & veggies",
+          "priceCents": 1350,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "vegetable-soup",
+          "name": "Vegetable Soup",
+          "priceCents": 1050,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "bbq-pork-noodle-soup",
+          "name": "BBQ Pork Noodle Soup",
+          "priceCents": 1250,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "chicken-noodle-soup",
+          "name": "Chicken Noodle Soup",
+          "priceCents": 1250,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "chefs-specialties",
+      "title": "Chef's Specialties",
+      "sortOrder": 4,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "general-tsos-chicken",
+          "name": "General Tso's Chicken",
+          "description": "Crispy chicken fried, then cooked with our special house sauce",
+          "priceCents": 1800,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": "/images/menu/general-tsos-chicken.webp",
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "orange-chicken",
+          "name": "Orange Chicken",
+          "description": "Crispy fried chicken cooked with the chef's special orange sauce",
+          "priceCents": 1800,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": "/images/menu/orange-chicken.webp",
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "orange-shrimp",
+          "name": "Orange Shrimp",
+          "description": "Crispy fried shrimp cooked with the chef's special orange sauce",
+          "priceCents": 1900,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "chicken-three-styles",
+          "name": "Chicken Three Styles",
+          "description": "General Tso's chicken, sweet & sour chicken, and kung pao chicken",
+          "priceCents": 2100,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "sesame-chicken",
+          "name": "Sesame Chicken",
+          "description": "Mar Far chicken cooked in our spicy Mandarin sauce",
+          "priceCents": 1825,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "kung-pao-deluxe",
+          "name": "Kung Pao Deluxe",
+          "description": "Shrimp, beef & chicken sautéed with veggies in spicy chef's sauce",
+          "priceCents": 1925,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "four-treasure-with-garlic-sauce",
+          "name": "Four Treasure with Garlic Sauce",
+          "description": "Beef, shrimp, BBQ pork and chicken sautéed with veggies in spicy Szechuan garlic sauce",
+          "priceCents": 2000,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "pad-thai",
+          "name": "Pad Thai",
+          "description": "No rice",
+          "variants": [
+            {
+              "label": "Chicken",
+              "priceCents": 1650
+            },
+            {
+              "label": "Pork",
+              "priceCents": 1650
+            },
+            {
+              "label": "Beef",
+              "priceCents": 1650
+            },
+            {
+              "label": "Tofu",
+              "priceCents": 1650
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-pad-thai",
+          "name": "Shrimp Pad Thai",
+          "description": "No rice",
+          "priceCents": 1825,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 9,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "chicken",
+      "title": "Chicken",
+      "sortOrder": 5,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "mar-far-chicken",
+          "name": "Mar Far Chicken",
+          "priceCents": 1700,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": "/images/menu/mar-far-chicken.webp",
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lemon-chicken",
+          "name": "Lemon Chicken",
+          "priceCents": 1775,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "cashew-chicken",
+          "name": "Cashew Chicken",
+          "priceCents": 1775,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "moo-goo-gai-pan",
+          "name": "Moo Goo Gai Pan",
+          "priceCents": 1725,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "broccoli-chicken",
+          "name": "Broccoli Chicken",
+          "priceCents": 1725,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "kung-pao-chicken",
+          "name": "Kung Pao Chicken",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "curry-chicken",
+          "name": "Curry Chicken",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "chicken-with-pea-pods",
+          "name": "Chicken with Pea Pods",
+          "priceCents": 1825,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "mongolian-chicken",
+          "name": "Mongolian Chicken",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 9,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "szechwan-chicken",
+          "name": "Szechwan Chicken",
+          "priceCents": 1825,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 10,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "beef",
+      "title": "Beef",
+      "sortOrder": 6,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "broccoli-beef",
+          "name": "Broccoli Beef",
+          "priceCents": 1850,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": "/images/menu/broccoli-beef.webp",
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "kung-pao-beef",
+          "name": "Kung Pao Beef",
+          "description": "Peanuts, peas and carrots, onion, celery and zucchini",
+          "priceCents": 1850,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "curry-beef",
+          "name": "Curry Beef",
+          "priceCents": 1850,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "beef-with-pea-pods",
+          "name": "Beef with Pea Pods",
+          "priceCents": 1950,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "szechwan-beef",
+          "name": "Szechwan Beef",
+          "description": "Beef and veggies stir-fried in our slightly sweet brown sauce",
+          "priceCents": 1950,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "mongolian-beef",
+          "name": "Mongolian Beef",
+          "description": "Napa cabbage, onion, zucchini and broccoli with brown sauce",
+          "priceCents": 1950,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "seafood",
+      "title": "Seafood",
+      "sortOrder": 7,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "kung-pao-shrimp",
+          "name": "Kung Pao Shrimp",
+          "priceCents": 1875,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "curry-shrimp",
+          "name": "Curry Shrimp",
+          "priceCents": 1875,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "szechwan-shrimp",
+          "name": "Szechwan Shrimp",
+          "priceCents": 1975,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "happy-family",
+          "name": "Happy Family",
+          "description": "Scallops, shrimp, BBQ pork and chicken with veggies cooked in brown sauce",
+          "priceCents": 1975,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-with-pea-pods",
+          "name": "Shrimp with Pea Pods",
+          "priceCents": 1875,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "walnut-shrimp",
+          "name": "Walnut Shrimp",
+          "priceCents": 2150,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "sweet-and-sour",
+      "title": "Sweet & Sour",
+      "sortOrder": 8,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "sweet-and-sour-pork",
+          "name": "Sweet & Sour Pork",
+          "priceCents": 1625,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "sweet-and-sour-chicken",
+          "name": "Sweet & Sour Chicken",
+          "priceCents": 1725,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": "/images/menu/sweet-and-sour-chicken.webp",
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "sweet-and-sour-shrimp",
+          "name": "Sweet & Sour Shrimp",
+          "priceCents": 1850,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "sweet-and-sour-combo",
+          "name": "Sweet & Sour Combo",
+          "priceCents": 1925,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "vegetarian",
+      "title": "Vegetarian Options",
+      "sortOrder": 9,
+      "note": "Served with steamed rice, or add pork fried rice for $2.00.",
+      "items": [
+        {
+          "id": "sauteed-pea-pods",
+          "name": "Sautéed Pea Pods",
+          "priceCents": 1650,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "sauteed-broccoli",
+          "name": "Sautéed Broccoli",
+          "priceCents": 1625,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "mixed-vegetable-deluxe",
+          "name": "Mixed Vegetable Deluxe",
+          "description": "Bean sprouts, zucchini, onion, broccoli and snow peas in a white sauce",
+          "priceCents": 1625,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "sesame-tofu-with-vegetables",
+          "name": "Sesame Tofu with Vegetables",
+          "description": "Napa cabbage, pea pods, onion and zucchini in sesame brown sauce",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "mongolian-tofu-with-vegetables",
+          "name": "Mongolian Tofu with Vegetables",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "home-style-tofu-with-vegetables",
+          "name": "Home Style Tofu with Vegetables",
+          "description": "Cooked in black bean sauce",
+          "priceCents": 1725,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "vegetable-lo-mein",
+          "name": "Vegetable Lo Mein",
+          "description": "No rice",
+          "priceCents": 1725,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "chow-mein",
+      "title": "Chow Mein",
+      "sortOrder": 10,
+      "note": "Served with crunchy noodles. Add pan-fried noodles for $2.00 extra. Steamed rice can be substituted for crunchy noodles.",
+      "items": [
+        {
+          "id": "vegetable-chow-mein",
+          "name": "Vegetable Chow Mein",
+          "priceCents": 1450,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "pork-chow-mein",
+          "name": "Pork Chow Mein",
+          "priceCents": 1600,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "chicken-chow-mein",
+          "name": "Chicken Chow Mein (White Meat)",
+          "priceCents": 1700,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "beef-chow-mein",
+          "name": "Beef Chow Mein",
+          "priceCents": 1725,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "cashew-chicken-subgum-chow-mein",
+          "name": "Cashew Chicken Subgum Chow Mein",
+          "priceCents": 1700,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-chow-mein",
+          "name": "Shrimp Chow Mein",
+          "priceCents": 1800,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "fried-rice",
+      "title": "Fried Rice",
+      "sortOrder": 11,
+      "items": [
+        {
+          "id": "egg-fried-rice",
+          "name": "Egg Fried Rice",
+          "priceCents": 1350,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "pork-fried-rice",
+          "name": "Pork Fried Rice",
+          "priceCents": 1425,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "chicken-fried-rice",
+          "name": "Chicken Fried Rice",
+          "priceCents": 1550,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "beef-fried-rice",
+          "name": "Beef Fried Rice",
+          "priceCents": 1600,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-fried-rice",
+          "name": "Shrimp Fried Rice",
+          "priceCents": 1700,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "house-special-fried-rice",
+          "name": "House Special Fried Rice",
+          "priceCents": 1750,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "vegetable-fried-rice",
+          "name": "Vegetable Fried Rice",
+          "priceCents": 1525,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "steamed-rice",
+          "name": "Steamed Rice",
+          "variants": [
+            {
+              "label": "Cup",
+              "priceCents": 450
+            },
+            {
+              "label": "Bowl",
+              "priceCents": 550
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "lo-mein-chow-fun",
+      "title": "Lo Mein & Chow Fun",
+      "sortOrder": 12,
+      "note": "All served with soft noodles.",
+      "items": [
+        {
+          "id": "garlic-pan-fried-noodle",
+          "name": "Garlic Pan Fried Noodle",
+          "description": "Yellow onion, bean sprouts and pan-fried noodles, stir-fried",
+          "priceCents": 1350,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "house-special-lo-mein",
+          "name": "House Special Lo Mein",
+          "description": "Shrimp, chicken, BBQ pork, veggies & soft noodles",
+          "priceCents": 1925,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lo-mein",
+          "name": "Lo Mein",
+          "description": "Beef, chicken or BBQ pork",
+          "priceCents": 1750,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Beef"
+                },
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "BBQ Pork"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "shrimp-lo-mein",
+          "name": "Shrimp Lo Mein",
+          "priceCents": 1900,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "house-special-chow-mein",
+          "name": "House Special Chow Mein",
+          "description": "Scallop, shrimp, chicken, BBQ pork, veggies & pan-fried noodles cooked in spicy house sauce",
+          "priceCents": 1925,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "hong-kong-chow-mai",
+          "name": "Hong Kong Chow Mai",
+          "description": "Shrimp, chicken, BBQ pork, egg, veggies & rice noodles, stir-fried",
+          "priceCents": 1925,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "singapore-chow-mai",
+          "name": "Singapore Chow Mai",
+          "description": "Shrimp, BBQ pork, egg, veggies & rice noodles stir-fried with curry flavor",
+          "priceCents": 1925,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "beef-chow-fun",
+          "name": "Beef Chow Fun",
+          "priceCents": 1825,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "chefs-special-chow-fun",
+          "name": "Chef's Special Chow Fun",
+          "description": "Beef, shrimp, BBQ pork, veggies & rice noodles stir-fried in the chef's special spicy sauce",
+          "priceCents": 1925,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 9,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "dinner-combos",
+      "title": "Dinner Special Combos",
+      "sortOrder": 13,
+      "items": [
+        {
+          "id": "deluxe-special",
+          "number": "DS",
+          "name": "Deluxe Special",
+          "priceCents": 1900,
+          "components": [
+            "Fried Shrimp",
+            "BBQ Pork",
+            "Cashew Chicken Subgum Chow Mein (crunchy noodles)",
+            "Spring Roll",
+            "Pork Fried Rice"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Fried Shrimp, BBQ Pork, Cashew Chicken Subgum Chow Mein (crunchy noodles), Spring Roll, Pork Fried Rice"
+        },
+        {
+          "id": "dinner-combo-no-1",
+          "number": "1",
+          "name": "Dinner Combo No. 1",
+          "priceCents": 1600,
+          "components": [
+            "Pork Chow Mein (crunchy noodles)",
+            "Pork Fried Rice",
+            "Sweet & Sour Pork"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Pork Chow Mein (crunchy noodles), Pork Fried Rice, Sweet & Sour Pork"
+        },
+        {
+          "id": "dinner-combo-no-2",
+          "number": "2",
+          "name": "Dinner Combo No. 2",
+          "priceCents": 1675,
+          "components": [
+            "Fried Shrimp",
+            "Pork Fried Rice",
+            "Mar Far Chicken"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Fried Shrimp, Pork Fried Rice, Mar Far Chicken"
+        },
+        {
+          "id": "dinner-combo-no-3",
+          "number": "3",
+          "name": "Dinner Combo No. 3",
+          "priceCents": 1800,
+          "components": [
+            "Pork Chow Mein (crunchy noodles)",
+            "Pork Fried Rice",
+            "Fried Shrimp",
+            "Sweet & Sour Chicken"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Pork Chow Mein (crunchy noodles), Pork Fried Rice, Fried Shrimp, Sweet & Sour Chicken"
+        },
+        {
+          "id": "dinner-combo-no-4",
+          "number": "4",
+          "name": "Dinner Combo No. 4",
+          "priceCents": 1800,
+          "components": [
+            "Chicken Chow Mein (crunchy noodles)",
+            "Pork Fried Rice",
+            "Fried Shrimp",
+            "Mar Far Chicken"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Chicken Chow Mein (crunchy noodles), Pork Fried Rice, Fried Shrimp, Mar Far Chicken"
+        },
+        {
+          "id": "dinner-combo-no-5",
+          "number": "5",
+          "name": "Dinner Combo No. 5",
+          "priceCents": 1775,
+          "components": [
+            "Pork Fried Rice",
+            "Spring Roll",
+            "Sweet & Sour Pork",
+            "Fried Shrimp"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Pork Fried Rice, Spring Roll, Sweet & Sour Pork, Fried Shrimp"
+        },
+        {
+          "id": "dinner-combo-no-6",
+          "number": "6",
+          "name": "Dinner Combo No. 6",
+          "priceCents": 1825,
+          "components": [
+            "Broccoli Beef",
+            "Pork Fried Rice",
+            "Sweet & Sour Pork",
+            "Fried Shrimp"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Broccoli Beef, Pork Fried Rice, Sweet & Sour Pork, Fried Shrimp"
+        },
+        {
+          "id": "dinner-combo-no-7",
+          "number": "7",
+          "name": "Dinner Combo No. 7",
+          "priceCents": 1825,
+          "components": [
+            "Kung Pao Chicken",
+            "Pork Fried Rice",
+            "Sweet & Sour Pork",
+            "Fried Shrimp"
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Kung Pao Chicken, Pork Fried Rice, Sweet & Sour Pork, Fried Shrimp"
+        },
+        {
+          "id": "dinner-combo-no-8",
+          "number": "8",
+          "name": "Dinner Combo No. 8",
+          "priceCents": 1825,
+          "components": [
+            "Broccoli Chicken",
+            "Pork Fried Rice",
+            "BBQ Pork",
+            "Mar Far Chicken"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 9,
+          "sourcePage": 1,
+          "approval": "approved",
+          "description": "Broccoli Chicken, Pork Fried Rice, BBQ Pork, Mar Far Chicken"
+        }
+      ]
+    },
+    {
+      "id": "family-dinners",
+      "title": "Family Style Dinners",
+      "sortOrder": 14,
+      "note": "For two or more people, priced per person. Every style starts with spring rolls, BBQ pork & crab puffs.",
+      "items": [
+        {
+          "id": "family-style-a",
+          "name": "Family Dinner Style A",
+          "description": "Appetizers: spring rolls, BBQ pork & crab puffs · 4+ people also includes General Tso's chicken",
+          "priceCents": 1875,
+          "perPerson": true,
+          "minQuantity": 2,
+          "components": [
+            "Cashew Chicken",
+            "Pork Fried Rice",
+            "Sweet & Sour Pork",
+            "Fried Shrimp"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "family-style-b",
+          "name": "Family Dinner Style B",
+          "description": "Appetizers: spring rolls, BBQ pork & crab puffs · 4+ people also includes orange chicken",
+          "priceCents": 1925,
+          "perPerson": true,
+          "minQuantity": 2,
+          "components": [
+            "Broccoli Beef",
+            "Mar Far Chicken",
+            "Pork Fried Rice",
+            "Fried Shrimp"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "family-style-c",
+          "name": "Family Dinner Style C",
+          "description": "Appetizers: spring rolls, BBQ pork & crab puffs · 4+ people also includes fried shrimp",
+          "priceCents": 2025,
+          "perPerson": true,
+          "minQuantity": 2,
+          "components": [
+            "Mongolian Chicken",
+            "Sweet & Sour Chicken",
+            "Szechwan Shrimp",
+            "Pork Fried Rice"
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 1,
+          "approval": "approved"
+        },
+        {
+          "id": "family-style-d",
+          "name": "Family Dinner Style D",
+          "description": "Appetizers: spring rolls, BBQ pork & crab puffs · 3+ people also includes fried shrimp",
+          "priceCents": 1850,
+          "perPerson": true,
+          "minQuantity": 2,
+          "components": [
+            "Pork Fried Rice",
+            "Mar Far Chicken",
+            "Sweet & Sour Pork",
+            "Cashew Subgum Chicken Chow Mein with pan-fried noodles"
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": true,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 1,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "lunch",
+      "title": "Lunch Specialty",
+      "sortOrder": 15,
+      "note": "Served noon – 4 PM with pork fried rice and your choice of a spring roll (1 pc) or crab puffs (2 pc).",
+      "servedWindow": "lunch",
+      "items": [
+        {
+          "id": "lunch-pea-pods",
+          "name": "Chicken or Beef with Pea Pods",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "Beef"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-broccoli",
+          "name": "Broccoli Beef or Chicken",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Beef"
+                },
+                {
+                  "label": "Chicken"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-moo-goo-gai-pan",
+          "name": "Moo Goo Gai Pan",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-curry",
+          "name": "Curry Chicken or Beef",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "Beef"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-cashew-chicken",
+          "name": "Cashew Chicken",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 5,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-kung-pao",
+          "name": "Kung Pao Chicken or Beef",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "Beef"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 6,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-kung-pao-shrimp",
+          "name": "Kung Pao Shrimp",
+          "priceCents": 1650,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 7,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-garlic-sauce",
+          "name": "Chicken or Beef with Garlic Sauce",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "Beef"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 8,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-mongolian",
+          "name": "Mongolian Beef or Chicken",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Beef"
+                },
+                {
+                  "label": "Chicken"
+                }
+              ]
+            },
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 9,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-general-tsos",
+          "name": "General Tso's Chicken",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 10,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-orange-chicken",
+          "name": "Orange Chicken",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 11,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-sesame-chicken",
+          "name": "Sesame Chicken",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 12,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-mixed-vegetable",
+          "name": "Mixed Vegetable Deluxe",
+          "priceCents": 1425,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 13,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-sesame-tofu",
+          "name": "Sesame Tofu with Vegetables",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 14,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-mongolian-tofu",
+          "name": "Mongolian Tofu with Vegetables",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 15,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-home-style-tofu",
+          "name": "Home Style Tofu with Vegetables",
+          "priceCents": 1500,
+          "options": [
+            {
+              "label": "Side",
+              "choices": [
+                {
+                  "label": "Spring Roll (1 pc)"
+                },
+                {
+                  "label": "Crab Puffs (2 pc)"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 16,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "choice-combinations",
+      "title": "Choice Combinations",
+      "sortOrder": 16,
+      "note": "Served noon – 4 PM. BBQ pork and fried shrimp are $1.00 extra. Pan-fried noodles are $2.00 extra on chow mein dishes.",
+      "servedWindow": "lunch",
+      "items": [
+        {
+          "id": "any-2-items",
+          "name": "Any 2 Items",
+          "priceCents": 1325,
+          "options": [
+            {
+              "label": "Choose from",
+              "choices": [
+                {
+                  "label": "Pork Fried Rice"
+                },
+                {
+                  "label": "Pork Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Spring Roll"
+                },
+                {
+                  "label": "Mar Far Chicken"
+                },
+                {
+                  "label": "Sweet & Sour Pork"
+                },
+                {
+                  "label": "Crab Meat Puffs"
+                },
+                {
+                  "label": "Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Sweet & Sour Chicken"
+                },
+                {
+                  "label": "Cashew Subgum Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "BBQ Pork",
+                  "deltaCents": 100
+                },
+                {
+                  "label": "Fried Shrimp",
+                  "deltaCents": 100
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "any-3-items",
+          "name": "Any 3 Items",
+          "priceCents": 1425,
+          "options": [
+            {
+              "label": "Choose from",
+              "choices": [
+                {
+                  "label": "Pork Fried Rice"
+                },
+                {
+                  "label": "Pork Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Spring Roll"
+                },
+                {
+                  "label": "Mar Far Chicken"
+                },
+                {
+                  "label": "Sweet & Sour Pork"
+                },
+                {
+                  "label": "Crab Meat Puffs"
+                },
+                {
+                  "label": "Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Sweet & Sour Chicken"
+                },
+                {
+                  "label": "Cashew Subgum Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "BBQ Pork",
+                  "deltaCents": 100
+                },
+                {
+                  "label": "Fried Shrimp",
+                  "deltaCents": 100
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "any-4-items",
+          "name": "Any 4 Items",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Choose from",
+              "choices": [
+                {
+                  "label": "Pork Fried Rice"
+                },
+                {
+                  "label": "Pork Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Spring Roll"
+                },
+                {
+                  "label": "Mar Far Chicken"
+                },
+                {
+                  "label": "Sweet & Sour Pork"
+                },
+                {
+                  "label": "Crab Meat Puffs"
+                },
+                {
+                  "label": "Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "Sweet & Sour Chicken"
+                },
+                {
+                  "label": "Cashew Subgum Chicken Chow Mein (crunchy noodles)"
+                },
+                {
+                  "label": "BBQ Pork",
+                  "deltaCents": 100
+                },
+                {
+                  "label": "Fried Shrimp",
+                  "deltaCents": 100
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    },
+    {
+      "id": "lunch-lo-mein",
+      "title": "Lunch Lo Mein",
+      "sortOrder": 17,
+      "note": "Served noon – 4 PM, with soft noodles.",
+      "servedWindow": "lunch",
+      "items": [
+        {
+          "id": "lunch-shrimp-lo-mein",
+          "name": "Shrimp Lo Mein",
+          "priceCents": 1675,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 1,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-lo-mein",
+          "name": "Beef, Chicken or BBQ Pork Lo Mein",
+          "priceCents": 1525,
+          "options": [
+            {
+              "label": "Choice",
+              "choices": [
+                {
+                  "label": "Beef"
+                },
+                {
+                  "label": "Chicken"
+                },
+                {
+                  "label": "BBQ Pork"
+                }
+              ]
+            }
+          ],
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 2,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-vegetable-lo-mein",
+          "name": "Vegetable Lo Mein",
+          "priceCents": 1450,
+          "spiceAdjustable": false,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 3,
+          "sourcePage": 2,
+          "approval": "approved"
+        },
+        {
+          "id": "lunch-house-chow-mein",
+          "name": "House Chow Mein",
+          "description": "Chicken, BBQ pork & shrimp",
+          "priceCents": 1650,
+          "spiceAdjustable": true,
+          "dietary": [],
+          "available": true,
+          "featured": false,
+          "image": null,
+          "sortOrder": 4,
+          "sourcePage": 2,
+          "approval": "approved"
+        }
+      ]
+    }
+  ]
+}
